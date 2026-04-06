@@ -6,7 +6,7 @@ def main():
         print("🚀 Telegram-bot initialization...")
         run_bot()
     except ImportError as e:
-        print(f"✖ Import Error: {e}")
+        print(f"❌ Import Error: {e}")
         sys.exit(1)
 
 
